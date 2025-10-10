@@ -1,4 +1,7 @@
 # 머신러닝 및 실습(1) 
+Christopher M. Bishop
+<b1> Pattern Recognition and
+Machine Learning <b1>
 
 Contents
 Preface vii
