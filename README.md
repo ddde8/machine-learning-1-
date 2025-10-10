@@ -39,11 +39,11 @@ Contents xiii
   
   1.2 Probability Theory . . . . . . . . . . . . . . . . . . . . . . . . . . 12<br>
     1.2.1 Probability densities . . . . . . . . . . . . . . . . . . . . . 17<br>
-    1.2.2 Expectations and covariances . . . . . . . . . . . . . . . . 19
-    1.2.3 Bayesian probabilities . . . . . . . . . . . . . . . . . . . . 21
-    1.2.4 The Gaussian distribution . . . . . . . . . . . . . . . . . . 24
-    1.2.5 Curve fitting re-visited . . . . . . . . . . . . . . . . . . . . 28
-    1.2.6 Bayesian curve fitting . . . . . . . . . . . . . . . . . . . . 30
+    1.2.2 Expectations and covariances . . . . . . . . . . . . . . . . 19<br>
+    1.2.3 Bayesian probabilities . . . . . . . . . . . . . . . . . . . . 21<br>
+    1.2.4 The Gaussian distribution . . . . . . . . . . . . . . . . . . 24<br>
+    1.2.5 Curve fitting re-visited . . . . . . . . . . . . . . . . . . . . 28<br>
+    1.2.6 Bayesian curve fitting . . . . . . . . . . . . . . . . . . . . 30<br>
   1.3 Model Selection . . . . . . . . . . . . . . . . . . . . . . . . . . .32
     1.4 The Curse of Dimensionality . . . . . . . . . . . . . . . . . . . . . 33
     1.5 Decision Theory . . . . . . . . . . . . . . . . . . . . . . . . . . . 38
@@ -332,3 +332,4 @@ Appendix D Calculus of Variations 703
 Appendix E Lagrange Multipliers 707
 References 711
 Index 729
+<br>
