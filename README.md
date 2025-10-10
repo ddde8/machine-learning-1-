@@ -1,17 +1,17 @@
 # 머신러닝 및 실습(1) 
 Christopher M. Bishop
 <b1> Pattern Recognition and
-Machine Learning <b1>
+Machine Learning </b1>
 
 Contents
 Preface vii
 Mathematical notation xi
 Contents xiii
 
-1 Introduction 1
-  1.1 Example: Polynomial Curve Fitting . . . . . . . . . . . . . . . . . 4
-  1.2 Probability Theory . . . . . . . . . . . . . . . . . . . . . . . . . . 12
-    1.2.1 Probability densities . . . . . . . . . . . . . . . . . . . . . 17
+1 Introduction 1<br>
+  1.1 Example: Polynomial Curve Fitting . . . . . . . . . . . . . . . . . 4<br>
+  1.2 Probability Theory . . . . . . . . . . . . . . . . . . . . . . . . . . 12<br>
+    1.2.1 Probability densities . . . . . . . . . . . . . . . . . . . . . 17<br>
     1.2.2 Expectations and covariances . . . . . . . . . . . . . . . . 19
     1.2.3 Bayesian probabilities . . . . . . . . . . . . . . . . . . . . 21
     1.2.4 The Gaussian distribution . . . . . . . . . . . . . . . . . . 24
