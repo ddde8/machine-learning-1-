@@ -38,7 +38,6 @@ Contents xiii
   1.1 Example: Polynomial Curve Fitting . . . . . . . . . . . . . . . . . 4<br>
   
   1.2 Probability Theory . . . . . . . . . . . . . . . . . . . . . . . . . . 12<br>
-  
     1.2.1 Probability densities . . . . . . . . . . . . . . . . . . . . . 17<br>
     1.2.2 Expectations and covariances . . . . . . . . . . . . . . . . 19
     1.2.3 Bayesian probabilities . . . . . . . . . . . . . . . . . . . . 21
